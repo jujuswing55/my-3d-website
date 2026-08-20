@@ -1,0 +1,7 @@
+# ไม่เอาโฟลเดอร์ฐานข้อมูลขึ้นไป
+mysql-data/
+db_data/
+
+# ไฟล์ระบบของ Mac/Windows
+.DS_Store
+Thumbs.db
